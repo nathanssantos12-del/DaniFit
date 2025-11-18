@@ -1,0 +1,170 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f7fafc;
+  color: #1a202c;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  box-shadow: 0 2px 4px #0001;
+  padding: 12px 32px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+}
+.logo svg {
+  height: 40px;
+  margin-right: 10px;
+}
+.logo span {
+  font-weight: bold;
+  font-size: 1.3em;
+  letter-spacing: 1px;
+  color: #2d6a4f;
+}
+nav a {
+  color: #3e3e3e;
+  text-decoration: none;
+  margin-left: 32px;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+nav a:hover {
+  color: #2d6a4f;
+}
+.hero {
+  text-align: center;
+  padding: 70px 20px 40px;
+  background: linear-gradient(135deg,#b7e4c7 40%,#fff 100%);
+}
+.hero h1 {
+  font-size: 2.3em;
+  margin-bottom: 0.6em;
+  color: #2d6a4f;
+}
+.hero .btn {
+  display: inline-block;
+  margin-top: 18px;
+  background: #2d6a4f;
+  color: #fff;
+  padding: 12px 38px;
+  border-radius: 28px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 2px 6px #2d6a4f22;
+  transition: background 0.2s;
+}
+.hero .btn:hover {
+  background: #40916c;
+}
+section {
+  margin: 40px auto;
+  max-width: 900px;
+  padding: 0 20px;
+}
+h2 {
+  color: #2d6a4f;
+  font-size: 2em;
+}
+.sobre p {
+  font-size: 1.1em;
+  line-height: 1.7;
+  margin-top: 14px;
+}
+.produtos {
+  text-align: center;
+}
+.grid-produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 28px;
+  margin: 32px 0 24px;
+}
+.produto {
+  background: #fff;
+  border-radius: 12px;
+  padding: 28px 18px;
+  box-shadow: 0 2px 8px #40916c22;
+}
+.produto h3 {
+  color: #40916c;
+  margin-bottom: 12px;
+}
+.produto p {
+  color: #444;
+  font-size: 1em;
+}
+.produtos .btn {
+  margin-top: 18px;
+}
+.contato {
+  background: #f1f1f1;
+  border-radius: 18px;
+  padding: 30px 22px;
+}
+.contato form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 13px;
+}
+.contato input, .contato textarea {
+  border: 1px solid #bcbcbc;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 1em;
+}
+.contato button {
+  background: #2d6a4f;
+  color: #fff;
+  border: none;
+  padding: 12px 0;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1.02em;
+  cursor: pointer;
+  margin-top: 4px;
+  transition: background 0.3s;
+}
+.contato button:hover {
+  background: #40916c;
+}
+.contato p {
+  text-align: center;
+  font-size: 1.07em;
+}
+.contato p a {
+  color: #40916c;
+  text-decoration: underline;
+}
+footer {
+  background: #2d6a4f;
+  color: #fff;
+  text-align: center;
+  padding: 18px 0;
+  margin-top: 40px;
+  border-top-left-radius: 28px;
+  border-top-right-radius: 28px;
+  font-size: 1em;
+}
+@media (max-width: 650px) {
+  header {
+    flex-direction: column;
+    padding: 14px 10px;
+  }
+  nav {
+    margin: 10px 0;
+  }
+  section {
+    padding: 0 8px;
+    max-width: 100%;
+  }
+  .grid-produtos {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+}

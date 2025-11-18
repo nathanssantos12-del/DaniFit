@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DaniFit Doceira - Doce Sim, Culpa Não!</title>
+  <link rel="icon" href="../04.08.2025/Icone.webp">
+  <style>
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: #fff;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 50px 20px 20px;
+    }
+
+    nav {
+      margin-top: 20px;
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      padding: 8px 12px;
+      border-radius: 5px;
+      transition: background-color 0.3s;
+      border: 1px solid #ddd;
+    }
+
+    nav a:hover {
+      background-color: #6dc36d;
+      color: white;
+      border-color: #6dc36d;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 800;
+    }
+
+    header span {
+      color: #6dc36d;
+    }
+
+    .slogan {
+      text-align: center;
+      font-size: 1.3rem;
+      margin-top: 10px;
+      font-weight: 600;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .image-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .image-grid img {
+      width: 180px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    .highlight {
+      text-align: center;
+      font-size: 1.2rem;
+      margin-top: 30px;
+      font-weight: 600;
+    }
+
+    .highlight span {
+      color: #6dc36d;
+    }
+
+    .mission {
+      text-align: center;
+      font-size: 1.1rem;
+      margin-top: 30px;
+      background-color: #f8f8f8;
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 40px;
+      align-items: center;
+    }
+
+    .about img {
+      width: 300px;
+      border-radius: 10px;
+    }
+
+    .about div {
+      flex: 1;
+    }
+
+    .products, .testimonials, .contact {
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    .products h2, .testimonials h2, .contact h2 {
+      color: #333;
+      margin-bottom: 20px;
+    }
+
+    .product-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 50px;
+    }
+
+    .product {
+      background: #f4f4f4;
+      border-radius: 10px;
+      padding: 15px;
+      width: 250px;
+    }
+
+    .product img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      background: #6dc36d;
+      color: white;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+    a.button {
+      display: inline-block;
+      margin-top: 15px;
+      background: #6dc36d;
+      color: white;
+      padding: 10px 25px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a.button:hover {
+      background: #58a958;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+        <nav>
+      <a href="#missao">Nossa Missão</a>
+      <a href="#quem-somos">Quem é Danila Silva</a>
+      <a href="#produtos">Nossos Doces</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Entre em Contato</a>
+    </nav>  
+    <h1>Dani<span>🌿</span>Fit<br>Doceira desde 2012</h1>
+    <p class="slogan">Doce sim, culpa não!</p>
+    </header>
+
+  <section>
+    <div class="image-grid">
+      <img src="Sem açucar.avif" alt="Sem açucar">
+      <img src="Sem glúten.avif" alt="Sem glúten">
+      <img src="Sem lactose.avif" alt="Sem lactose">
+    </div>
+
+    <p class="highlight">
+      Todos os nossos doces são feitos <br>
+      <span>sem adição de açúcares, sem glúten e sem lactose</span>
+    </p>
+
+    <div class="mission" id="missao">
+      <h3> Nossa Missão </h3>
+      <p>Inspirar pessoas a ter uma alimentação saudável e comer coisas gostosas sem sair da dieta!</p>
+    </div>
+    <div class="about" id="quem-somos">
+      <img src="Mulher.jpg" alt="Danila Silva">
+      <div>
+        <h2>Quem é Danila Silva?</h2>
+        <p>Danila sempre amou doces, mas também se preocupava com a saúde. Ao descobrir que podia unir sabor e equilíbrio, criou a <strong>DaniFit</strong> — uma doceira que transforma receitas tradicionais em versões saudáveis e deliciosas.</p>
+        <p>Hoje, Danila continua produzindo com amor e criatividade para que todos possam desfrutar de um doce sem culpa!</p>
+      </div>
+    </div>
+    <div class="products" id="produtos">
+      <h2> Nossos Doces Fitness</h2>
+      <div class="product-grid">
+        <div class="product">
+          <img src="Brownie.webp" alt="Brownie Fit">
+          <h4>Brownie Proteico</h4>
+          <p>Feito com cacau puro, banana e aveia. Natural e delicioso!</p>
+        </div>
+        <div class="product">
+          <img src="Mousse.webp" alt="Mousse Proteico">
+          <h4>Mousse Proteico</h4>
+          <p>Com textura cremosa e alto teor de proteína. Pode comer à vontade!</p>
+        </div>
+        <div class="product">
+          <img src="Brigadeiro.jpg" alt="Brigadeiro Fit">
+          <h4>Brigadeiro Fit</h4>
+          <p>Feito com cacau 70% e adoçante natural. O sabor do tradicional sem culpa.</p>
+        </div>
+      </div>
+      <a href="#contato" class="button">Peça Agora</a>
+    </div>
+    <div class="testimonials" id="depoimentos">
+      <h2> Depoimentos</h2>
+      <p>“Os melhores doces fit que já provei! Dá pra comer sem sair da dieta.” — <em>Maria F.</em></p>
+      <p>“Perfeitos para quem quer manter o foco e ainda assim se deliciar.” — <em>Nathan S.</em></p>
+    </div>
+    <div class="contact" id="contato">
+      <h2> Entre em Contato</h2>
+      <p>Quer encomendar ou saber mais? Envie uma mensagem em nosso contato do WhatsApp (11) 4002-8922</p>
+      <a href="dani.doces@gmail.com" class="button">Fale Conosco</a>
+    </div>
+    </section>
+
+  <footer>
+    <p>© 2025 DaniFit Doceira — Feito com amor e cacau</p>
+  </footer>
+
+</body>
+</html>
